@@ -111,7 +111,7 @@ def find_books(input_dir, manifest_path):
     books = []
     used = {e["book_id"] for e in manifest.values()}
     counter = 1
-    for pdf in sorted(input_dir.glob("*.pdf"), key=lambda p: p.name.lower()):
+    for pdf in sorted(input_dir.glob("*.pdf"), key=lambda p: squash(p.stem)):  # ignores - _ and spaces
         entry = manifest.get(squash(pdf.stem))
         if entry:
             book_id, name = entry["book_id"], entry["book_name"]
@@ -121,7 +121,8 @@ def find_books(input_dir, manifest_path):
             book_id, name = f"BOOK{counter:03d}", pdf.stem
             used.add(book_id)
         books.append({"id": book_id, "name": name, "pdf": pdf})
-    return books
+    # Manifest books in ID order (AYU003, AYU004, ...), then any others by title.
+    return sorted(books, key=lambda b: (b["id"].startswith("BOOK"), b["id"]))
 
 
 def existing_output(book, output_dir):
@@ -385,9 +386,9 @@ def main():
         if done:
             log(f"  DONE     {book['pdf'].name}  (found {done.name})")
         elif any(s.lower() in book["pdf"].name.lower() for s in args.skip):
-            log(f"  SKIPPED  {book['pdf'].name}")
+            log(f"  SKIPPED  {book['id']}  {book['pdf'].name}")
         else:
-            log(f"  PENDING  {book['pdf'].name}")
+            log(f"  PENDING  {book['id']}  {book['pdf'].name}")
             pending.append(book)
 
     if args.check:
