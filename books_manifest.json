@@ -1,0 +1,42 @@
+[
+  {
+    "book_id": "AYU003",
+    "book_name": "A History of Indian Medical Literature Vol 1A",
+    "pdf_file": "A_History_of_Indian_Medical_Literature_Vol-1A.pdf"
+  },
+  {
+    "book_id": "AYU004",
+    "book_name": "A History of Indian Medical Literature Vol 1B",
+    "pdf_file": "A-History-of-Indian-Medical-Literature-Vol-1B.pdf"
+  },
+  {
+    "book_id": "AYU005",
+    "book_name": "A History of Indian Medical Literature Vol IIA",
+    "pdf_file": "A-History-of-Indian-Medical-Literature-Vol-IIA.pdf"
+  },
+  {
+    "book_id": "AYU006",
+    "book_name": "A History of Indian Medical Literature Vol IIB",
+    "pdf_file": "A-History-of-Indian-Medical-Literature-Vol-IIB.pdf"
+  },
+  {
+    "book_id": "AYU007",
+    "book_name": "A History of Indian Medical Literature Vol III",
+    "pdf_file": "A-History-of-Indian-Medical-Literature-Vol-III.pdf"
+  },
+  {
+    "book_id": "AYU008",
+    "book_name": "Antiquity of Hindoo Medicine",
+    "pdf_file": "Antiquity of Hindoo medicine.pdf"
+  },
+  {
+    "book_id": "AYU009",
+    "book_name": "History of Hindu Chemistry Part 2",
+    "pdf_file": "History of Hindu Chemistry Part 2.pdf"
+  },
+  {
+    "book_id": "AYU010",
+    "book_name": "History of Indian Medicine Part 1",
+    "pdf_file": "History of Indian Medicine Part 1.pdf"
+  }
+]

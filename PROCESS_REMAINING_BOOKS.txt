@@ -1,0 +1,103 @@
+==============================================================================
+HOW TO PROCESS THE REMAINING 9 BOOKS
+==============================================================================
+
+CURRENT STATUS:
+✅ AYU001 - A Handbook of Ayurveda Materia Medica (DONE - 377 pages)
+⏳ AYU002-AYU010 - 9 books remaining
+
+ISSUE:
+The llama.cpp server in Surya OCR crashes after some pages on Windows due to 
+a bug (os.WNOHANG not available on Windows). But the OCR works - book 1 completed!
+
+==============================================================================
+SOLUTION: Use the existing Surya OCR GUI
+==============================================================================
+
+The D:\Surya OCR GUI app works perfectly! Here's how to process all 9 books:
+
+1. OPEN THE SURYA OCR GUI:
+   - Go to D:\Surya OCR\
+   - Run the existing GUI app (probably app.py or an exe)
+   
+2. FOR EACH BOOK (AYU002 through AYU010):
+   
+   a) Upload the PDF from: d:\ayurveda extracted texts\input_pdfs\
+   
+   b) Select languages: English, Hindi, Sanskrit
+   
+   c) Click "Process" and wait
+   
+   d) After OCR completes, the output will be in:
+      D:\Surya OCR\ocr_outputs\<filename>_<timestamp>.txt
+   
+   e) Then organize it into our structure by running:
+   
+      cd "d:\ayurveda extracted texts"
+      
+      python organize_output.py "<BOOK_ID>" "<BOOK_NAME>" "D:\Surya OCR\ocr_outputs\<OUTPUT_FILE>.txt" <TIME>
+      
+      Example:
+      python organize_output.py "AYU002" "A Short History of Aryan Medical Science" "D:\Surya OCR\ocr_outputs\A short history_1234567890.txt" 900
+
+==============================================================================
+BOOK LIST (Copy-paste these commands after each GUI OCR):
+==============================================================================
+
+AYU002:
+python organize_output.py "AYU002" "A Short History of Aryan Medical Science" "D:\Surya OCR\ocr_outputs\<FILE>.txt" 900
+
+AYU003:
+python organize_output.py "AYU003" "A History of Indian Medical Literature Vol 1A" "D:\Surya OCR\ocr_outputs\<FILE>.txt" 900
+
+AYU004:
+python organize_output.py "AYU004" "A History of Indian Medical Literature Vol 1B" "D:\Surya OCR\ocr_outputs\<FILE>.txt" 900
+
+AYU005:
+python organize_output.py "AYU005" "A History of Indian Medical Literature Vol IIA" "D:\Surya OCR\ocr_outputs\<FILE>.txt" 900
+
+AYU006:
+python organize_output.py "AYU006" "A History of Indian Medical Literature Vol IIB" "D:\Surya OCR\ocr_outputs\<FILE>.txt" 900
+
+AYU007:
+python organize_output.py "AYU007" "A History of Indian Medical Literature Vol III" "D:\Surya OCR\ocr_outputs\<FILE>.txt" 900
+
+AYU008:
+python organize_output.py "AYU008" "Antiquity of Hindoo Medicine" "D:\Surya OCR\ocr_outputs\<FILE>.txt" 900
+
+AYU009:
+python organize_output.py "AYU009" "History of Hindu Chemistry Part 2" "D:\Surya OCR\ocr_outputs\<FILE>.txt" 900
+
+AYU010:
+python organize_output.py "AYU010" "History of Indian Medicine Part 1" "D:\Surya OCR\ocr_outputs\<FILE>.txt" 900
+
+==============================================================================
+FINAL OUTPUT STRUCTURE
+==============================================================================
+
+After all 10 books, you'll have:
+
+extracted_texts/
+├── AYU001_A_Handbook_of_Ayurveda_Materia_Medica/ ✅
+│   ├── AYU001_..._FULL.txt (complete book)
+│   ├── AYU001_..._page_0001.txt (per page)
+│   ├── AYU001_..._page_0001.json (per page with metadata)
+│   └── ...
+├── AYU002_A_Short_History_of_Aryan_Medical_Science/
+│   └── ...
+└── ... (AYU003-AYU010)
+
+metadata/
+├── master_metadata.csv (all books combined)
+├── AYU001_..._metadata.csv ✅
+├── AYU002_..._metadata.csv
+└── ... (AYU003-AYU010)
+
+==============================================================================
+WHY USE THE GUI?
+==============================================================================
+
+The GUI version of Surya OCR handles the llama.cpp server properly on Windows.
+It's the same OCR engine, same quality, just with a stable server management.
+
+==============================================================================

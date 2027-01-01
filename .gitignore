@@ -1,0 +1,54 @@
+# Input PDFs (large files)
+input_pdfs/*.pdf
+
+# Extracted outputs
+extracted_texts/
+!extracted_texts/.gitkeep
+
+# Metadata
+metadata/*.csv
+!metadata/.gitkeep
+
+# Logs
+logs/*.log
+!logs/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Models cache (Surya downloads models)
+.cache/
+*.pth
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
