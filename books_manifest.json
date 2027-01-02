@@ -38,5 +38,55 @@
     "book_id": "AYU010",
     "book_name": "History of Indian Medicine Part 1",
     "pdf_file": "History of Indian Medicine Part 1.pdf"
+  },
+  {
+    "book_id": "AYU011",
+    "book_name": "Medical Ritual In The Atharvaveda Tradition",
+    "pdf_file": "Medical_Ritual_In_The_Atharvaveda_Tradition.pdf"
+  },
+  {
+    "book_id": "AYU012",
+    "book_name": "The Surgical Instruments Of The Hindus Vol 1",
+    "pdf_file": "The_Surgical_Instruments_Of_The_Hindus_Vol-1.pdf"
+  },
+  {
+    "book_id": "AYU013",
+    "book_name": "The Surgical Instruments Of The Hindus Vol 2",
+    "pdf_file": "The_Surgical_Instruments_Of_The_Hindus_Vol-2.pdf"
+  },
+  {
+    "book_id": "AYU014",
+    "book_name": "Anjananidanam",
+    "pdf_file": "अञ्जननिदानम्.pdf"
+  },
+  {
+    "book_id": "AYU015",
+    "book_name": "Anupanadarpanah",
+    "pdf_file": "अनुपानदर्पणः.pdf"
+  },
+  {
+    "book_id": "AYU016",
+    "book_name": "Abhinavam Prasutitantram",
+    "pdf_file": "अभिनवं_प्रसूतितन्त्रम्.pdf"
+  },
+  {
+    "book_id": "AYU017",
+    "book_name": "Abhinavanighantuh",
+    "pdf_file": "अभिनवनिघण्टुः.pdf"
+  },
+  {
+    "book_id": "AYU018",
+    "book_name": "Ashvavaidyakam",
+    "pdf_file": "अश्ववैद्यकम्.pdf"
+  },
+  {
+    "book_id": "AYU019",
+    "book_name": "Ashvavaidyakam Tatha Ashvachikitsa",
+    "pdf_file": "अश्ववैद्यकम्_तथा_अश्वचिकित्सा.pdf"
+  },
+  {
+    "book_id": "AYU020",
+    "book_name": "Ashvavaidyakam Prathamabhagah",
+    "pdf_file": "अश्ववैद्यकम्-प्रथमभागः.pdf"
   }
 ]

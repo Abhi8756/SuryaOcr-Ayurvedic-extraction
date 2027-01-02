@@ -20,6 +20,7 @@ import subprocess
 import sys
 import time
 import traceback
+import unicodedata
 from datetime import datetime
 from pathlib import Path
 
@@ -98,7 +99,10 @@ def safe_name(name):
 
 
 def squash(name):
-    return re.sub(r"[^a-z0-9]", "", name.lower())
+    return "".join(
+        ch for ch in name.lower()
+        if ch.isalnum() or unicodedata.category(ch).startswith("M")
+    )
 
 
 def find_books(input_dir, manifest_path):
@@ -231,7 +235,10 @@ def render(doc, index):
 
 def write_atomic(path, content):
     temp = path.with_name(path.name + ".tmp")
-    temp.write_text(content, encoding="utf-8")
+    with open(temp, "w", encoding="utf-8") as f:
+        f.write(content)
+        f.flush()
+        os.fsync(f.fileno())
     os.replace(temp, path)
 
 
